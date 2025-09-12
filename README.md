@@ -1,4 +1,4 @@
-# Super-Memo App
+# Spaced-Repetition-Ui
 
 A spaced repetition flashcard application built with Next.js.
 
